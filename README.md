@@ -5,6 +5,7 @@ This is a command-line application that lets you manage student records easily. 
 Here’s what you can do:
 
 Add Student: Enter a unique ID, name, and grade. The system makes sure no two students have the same ID. ✅
+
 Update Student: Change a student’s name or grade anytime. You only need the ID. 🔄
 
 Delete Student: Remove a student who has graduated or left. 🗑️

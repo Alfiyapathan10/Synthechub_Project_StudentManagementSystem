@@ -14,4 +14,7 @@ List Students: See all students in a clean, formatted table—no messy data! �
 
 Automatic Save: All your changes are saved in a JSON file. Close the program, come back tomorrow, and everything is still there. 💾
 
-The system uses Python classes and object-oriented programming, so each student is a neat object, and all operations are organized in a manager class. It’s simple, user-friendly, and perfect for learning OOP + file handling.
+Technologies
+-  Python 3
+-  JSON for data storage
+-  Classes, methods, and OOP concepts

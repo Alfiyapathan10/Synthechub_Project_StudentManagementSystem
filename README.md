@@ -21,4 +21,4 @@ Automatic Save: All your changes are saved in a JSON file. Close the program, co
 
   ![Image](https://github.com/user-attachments/assets/c5b0bc80-de64-48df-b1c4-1d66863aaf2c)
 
-  <!-- Uploading "WhatsApp Image 2026-02-15 at 9.09.28 PM (1).jpeg"... -->
+  

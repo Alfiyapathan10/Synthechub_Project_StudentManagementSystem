@@ -14,7 +14,7 @@ List Students: See all students in a clean, formatted table—no messy data! �
 
 Automatic Save: All your changes are saved in a JSON file. Close the program, come back tomorrow, and everything is still there. 💾
 
-Technologies
+ Technologies
 -  Python 3
 -  JSON for data storage
 -  Classes, methods, and OOP concepts

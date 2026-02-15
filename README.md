@@ -1,0 +1,1 @@
+# Synthechub_Project_StudentManagementSystem

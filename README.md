@@ -21,6 +21,5 @@ Automatic Save: All your changes are saved in a JSON file. Close the program, co
 
   ![Image](https://github.com/user-attachments/assets/c5b0bc80-de64-48df-b1c4-1d66863aaf2c)
 
-  ![Image](https://github.com/user-attachments/assets/12c0e800-d647-49ce-8dd2-994754f7154d)
 
   
